@@ -12,11 +12,11 @@ public:
         unordered_set<int> result;
         while (i<r)
         {
-            if (set1.find(nums2[i]) != set1.end()) result.insert(nums2[i]);
+            if (set1.find(nums2[i]) != set1.end()) result.insert(nums2[i]);//如果nums2里有与nums1一致的数,保留进result哈希表
             i++;
         }
         
-        return vector<int>(result.begin(), result.end()); 
+        return vector<int>(result.begin(), result.end()); //转换成vector表并输出
     }
 };
 
