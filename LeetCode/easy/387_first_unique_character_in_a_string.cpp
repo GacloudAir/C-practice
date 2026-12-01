@@ -9,13 +9,13 @@ public:
         unordered_map<char,int> chars;//使用哈希表较为方便,不过可以使用26位数组,
                                       //用其ASCII码减去a的,对小写字符有明显优势
         int i = 0; int n = s.size();
-        while(i < n)
+        while(i < n)//先快速存一遍表
         {
             chars[s[i]]++;
             i++;
         }
         i = 0;
-        while(i<n)
+        while(i<n)//在遍历一遍检查表中首个计次1的字母
         {
             if(chars[s[i]]==1) return i;
             i++;
