@@ -27,7 +27,7 @@ public:
                 st.push(curr);
                 curr = curr->left;
             }
-            curr = st.top();//curr == nullptr,此时栈记录了一个nullptr,需要退回指针并弹出栈顶;
+            curr = st.top();//curr == nullptr,此时需要退回curr指针,弹出栈顶并记录值;
             st.pop();
             res.push_back(curr->val);
 
