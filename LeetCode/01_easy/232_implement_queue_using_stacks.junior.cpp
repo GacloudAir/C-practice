@@ -41,7 +41,7 @@ public:
     }
     
     int peek() {
-                int r = inStack.size();
+        int r = inStack.size();
         int i = 0;
         while (i<r)
         {
@@ -52,7 +52,7 @@ public:
         }
         int ans = outStack.top();
         i = 0;
-        while (i<r-1)
+        while (i<r)//将pop代码复制到peek前记得要先改这里和上面的pop代码段
         {
             int temp = outStack.top();
             inStack.push(temp);
