@@ -1,6 +1,6 @@
 #include <iostream>
 #include <vector>
-#include <algorithm> // 提示：如果用取巧法，可能要用到 reverse
+#include <algorithm> 
 #include <stack>
 using namespace std;
 
