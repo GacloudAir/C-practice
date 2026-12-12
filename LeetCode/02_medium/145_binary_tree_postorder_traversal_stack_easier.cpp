@@ -27,7 +27,7 @@ public:
             TreeNode* curr = st.top();
             st.pop();
             res.push_back(curr->val); // 记录
-            // 先压左，再压右，这样出栈的时候就是先右后左
+            // 先压左,再压右,这样出栈的时候就是先右后左
             if (curr->left != nullptr) st.push(curr->left);
             if (curr->right != nullptr) st.push(curr->right);
         }
