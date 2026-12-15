@@ -18,7 +18,7 @@ public:
         if (leftNode==nullptr&&rightNode==nullptr) return true;
         else if (leftNode==nullptr||rightNode==nullptr) return false;
         else if (leftNode->val!=rightNode->val) return false;
-        bool outside = symmetric_judge(leftNode->left,rightNode->right);
+        bool outside = symmetric_judge(leftNode->left,rightNode->right);//直接获取bool状态,便于后续输出
         bool inside = symmetric_judge(leftNode->right,rightNode->left);
         return outside && inside;
     }

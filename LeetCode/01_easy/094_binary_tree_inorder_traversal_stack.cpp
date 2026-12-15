@@ -15,7 +15,6 @@ struct TreeNode {
 
 class Solution {
 public:
-    // 主函数
     vector<int> inorderTraversal(TreeNode* root) {
         vector<int> res;
         stack<TreeNode*> st;
